@@ -1,68 +1,77 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="preview/cover-night.jpg">
-  <img width="100%" src="preview/cover-day.jpg" alt="河流日记 · River Diary — 回放一天，写成日记。">
-</picture>
-
 <p align="center">
-  <strong>Mac 与 iPhone 上的自动日记</strong><br>
-  把足迹与随手记串成一条时间线。
+<a href="https://flowriver.xyz/">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="preview/pocket-night.jpg">
+    <source media="(max-width: 600px)" srcset="preview/pocket-day.jpg">
+    <source media="(prefers-color-scheme: dark)" srcset="preview/river-night.jpg">
+    <img width="100%" src="preview/river-day.jpg" alt="河流日记 River Diary · 回放一天，写成日记。Mac 与 iPhone 上的自动日记。">
+  </picture>
+</a>
 </p>
 
 <p align="center">
-  <a href="https://flowriver.xyz/#download"><img src="preview/download.png" width="136" alt="前往官网下载 Mac 版"></a>&nbsp;
-  <a href="https://flowriver.xyz/#book"><img src="preview/tour.png" width="136" alt="在官网浏览功能演示"></a>
+  <a href="https://flowriver.xyz/#download"><img width="120" src="preview/mac.png" alt="前往官网下载 Mac 版"></a>&nbsp;&nbsp;<a href="https://flowriver.xyz/#features"><img width="120" src="preview/replay.png" alt="在官网试看一天的回放"></a>
 </p>
-
-<p align="center"><sub>Mac 1.0.0 · Apple Silicon　/　iPhone 内测中</sub></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="preview/devices-night.jpg">
-  <img width="100%" src="preview/devices-day.jpg" alt="Mac 上的秋日手记《桥下那只白鹭》和 iPhone 上的冬日时间线">
-</picture>
-
-<p align="center"><sub>新版预览 · 虚构示例，界面与官网版有别</sub></p>
-
-## 09:24，咖啡凉了
-
-早上 9:10 到 9:45，你一直开着备忘录。那三十五分钟，都在写什么？晚上翻开时光书，答案藏在一条手记里。
-
-> 没有急着开始工作。在窗边坐到咖啡凉了，还在改昨天那篇的第一句。
-
-![12 月 27 日的两处记录。白天在时间线上核对备忘录的使用时段，晚上翻开时光书，重读那句手记。](preview/december.jpg)
-
-- **回放一天**　沿河流选中一分钟，查看当时的应用、地点或运动记录。每种来源都可以单独开关。
-- **随手补记**　在 Mac 上用快记写一句，或在 iPhone 上选个日期，补上昨天忘了写的事。
-- **翻阅时光书**　只记得「秋天」和「白鹭」？用季节和关键词找到那一页，拖动书签，顺着日期往前读。
 
 <p align="center">
-  <a href="preview/today.jpg">Mac 日记</a> · <a href="preview/note.jpg">补记</a> · <a href="preview/review.jpg">回顾</a> · <a href="preview/book.jpg">时光书</a>
+  Mac 1.0.0　·　iPhone 内测中<br>
+  <sub>新版预览与公开版有别，日记为虚构示例。</sub>
 </p>
 
-## 常见问题
+<br>
+
+<h3 align="center">桥下那只白鹭</h3>
+
+<p align="center">去时，白鹭用左脚站在石头上。<br>沿河走了二十二分钟。<br>回来时，它换了右脚。</p>
+
+<a href="https://flowriver.xyz/#features">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="preview/seasons-night.jpg">
+    <img width="100%" src="preview/seasons-day.jpg" alt="春樱、夏柳、秋枫、冬雪。点开四季手记，在河面上拖动，回到当天的某一分钟。">
+  </picture>
+</a>
+
+十月十五日，手机记下了一段步行。那只白鹭，留在了你的手记里。
+
+**回放**　沿着 [时间线](preview/phone.jpg) 拖动，回到下午两点十分，看看这段路走了多久。
+
+**补记**　在 Mac 上用快记写一句，或在 iPhone 上 [补写昨天](preview/note.jpg)。
+
+**重读**　几个月后，在 [时光书](preview/book.jpg) 里搜「白鹭」，就能翻回十月的那一页。
+
+<p align="center">
+  <a href="preview/today.jpg">今日手记</a> · <a href="preview/review.jpg">回顾</a> · <a href="https://flowriver.xyz/#book">浏览双端界面</a>
+</p>
+
+<br>
+
+### 日记先留在本机
+
+应用、地点、运动记录都可以单独开关。你也可以只写手记，把其余时间留白。
 
 <details>
-<summary><strong>不开 AI，也能记日记吗？</strong></summary>
+<summary>不开 AI，可以用哪些功能？</summary>
 
-可以。手记、快记和时间线都能独立使用。开启 AI 分析后，你允许使用的内容会发送给所选模型服务。阅读自动日志时，可以回到原始记录核对。
+可以写手记、用快记、回看时间线。同步和 AI 分析可以分别开启。开启 AI 分析后，你允许用于分析的内容会发送至所选的模型服务。阅读自动日志时，可以回到原始记录核对。[了解隐私设置](https://flowriver.xyz/privacy.html)
 
 </details>
 
 <details>
-<summary><strong>日记放在哪里？换设备怎么办？</strong></summary>
+<summary>换设备时，怎样带走日记？</summary>
 
-日记保存在本机。换设备前，请先创建可移植的加密备份，另行保存恢复码。确认新设备上的记录完整后，再清理旧设备。
+先创建可移植的加密备份，把恢复码另行保管。等到新设备恢复成功、核对过日记，再清理旧设备。
 
 </details>
 
 <details>
-<summary><strong>现在可以在哪些设备上安装？</strong></summary>
+<summary>哪里可以下载？</summary>
 
-[官网](https://flowriver.xyz/#download) 提供 Apple Silicon Mac 安装包和 SHA-256 校验值。iPhone 版仍在内部测试。你可以在[更新记录](https://flowriver.xyz/#changelog)查看版本变化。
+[官网下载页](https://flowriver.xyz/#download)提供 Apple Silicon Mac 公开版及 SHA-256 校验值。iPhone 版仍在内部测试。GitHub 仅展示产品和示例界面。
 
 </details>
 
 ---
 
 <p align="center">
-  <a href="https://flowriver.xyz/">官网</a> · <a href="https://flowriver.xyz/privacy.html">隐私说明</a> · <a href="https://flowriver.xyz/status">服务状态</a> · <a href="https://flowriver.xyz/#feedback">反馈问题</a>
+  <a href="https://flowriver.xyz/">官网</a> · <a href="https://flowriver.xyz/#changelog">更新</a> · <a href="https://flowriver.xyz/privacy.html">隐私</a> · <a href="https://flowriver.xyz/status">状态</a> · <a href="https://flowriver.xyz/#feedback">反馈</a>
 </p>
